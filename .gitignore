@@ -1,0 +1,7 @@
+.zig-cache/
+zig-out/
+zig-cache/
+data/*.csv
+data/*.bin
+!data/fixtures/
+.DS_Store
