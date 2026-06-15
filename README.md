@@ -1,10 +1,6 @@
-# zig-settlement-lab
+# zig-try-out
 
-Hands-on Zig experiments for **payment reconciliation**, **market-data aggregation**, and **GPU batch matching** — aimed at developers coming from Spring/Java and database/index work.
-
-> **Repo name:** use **`zig-settlement-lab`**.  
-> This folder is currently `zig-try-out`; rename when you like:
-> `mv zig-try-out zig-settlement-lab`
+Casual Zig playground — three small experiments inspired by reconciliation, market data, and GPU batch joins. Not production code; just a place to feel how Zig performs vs Spring/Java.
 
 ## Projects
 
@@ -54,7 +50,7 @@ zig build test
 ## Layout
 
 ```
-zig-settlement-lab/
+zig-try-out/
 ├── setup.sh                 # install Zig + build all projects
 ├── scripts/
 │   ├── run.sh               # run one project
@@ -64,10 +60,6 @@ zig-settlement-lab/
 ├── 02-market-engine/
 └── 03-gpu-batch-join/
 ```
-
-## Why this repo name?
-
-**`zig-settlement-lab`** — settlement covers reconciliation and payment-adjacent matching; *lab* signals experiments, not production gateway code. Alternatives: `zig-ledger-engine`, `zig-recon-forge`.
 
 ## Status
 

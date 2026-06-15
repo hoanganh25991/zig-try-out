@@ -62,7 +62,7 @@ run_smoke() {
 }
 
 main() {
-  info "zig-settlement-lab setup"
+  info "zig-try-out setup"
   info "Root: $ROOT"
 
   ensure_zig

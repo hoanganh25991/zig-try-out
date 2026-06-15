@@ -1,4 +1,4 @@
-# Implementation plan — zig-settlement-lab
+# Implementation plan — zig-try-out
 
 Three projects, ordered by difficulty. Each builds on skills from the previous one.
 
